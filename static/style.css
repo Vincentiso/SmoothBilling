@@ -239,6 +239,24 @@ footer {
     color: #b45309;
     font-weight: 600;
 }
+
+.logo {
+    transition: opacity 0.15s ease;
+}
+
+.logo:hover {
+    opacity: 0.75;
+}
+
+.btn-primary, .btn-outline, .btn-small, .btn-remove {
+    transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+.btn-primary:hover, .btn-outline:hover, .btn-small:hover, .btn-remove:hover {
+    filter: brightness(0.95);
+    transform: translateY(-1px);
+}
+
 @media print {
     .no-print {
         display: none !important;

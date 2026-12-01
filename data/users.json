@@ -10,5 +10,9 @@
   {
     "email": "tesss@gmail.com",
     "password_hash": "scrypt:32768:8:1$Ut6vvF8uABbqrhkW$7673c636c37caf5fd808b918cc85606cb5a5e19043cd9384469964a4f17fb75271a198979a1e01c9d425401e53b4dbc82e7d4a0d5f7a710bf7fb0f72d9e7ea89"
+  },
+  {
+    "email": "lbjejsdnffjs@gmail.com",
+    "password_hash": "scrypt:32768:8:1$saeNAAotnj898hbL$71936c693a97e93bec6bcc439e1dc32bb491091dcb6adefe9ef3ef177f51f9bbf7afbb0ff63fd7a3aa12b7abf0224fdf28da441fab22afb648f79f5347f25b06"
   }
 ]

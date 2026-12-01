@@ -1,23 +1,31 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SmoothBilling — Freelancer Invoicing</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
     <header class="navbar">
         <a href="/" class="logo">SmoothBilling</a>
         <nav>
+            {% if session.get("user_email") %}
+            <a href="/dashboard" class="btn-primary">Dashboard</a>
+            <a href="/logout" class="btn-outline">Log Out</a>
+            {% else %}
             <a href="/login" class="btn-outline">Log In</a>
-            <a href="/register" class="btn-primary">Get Started</a>
+            <a href="/register" class="btn-primary">Sign Up</a>
+            {% endif %}
         </nav>
     </header>
 
     <main class="hero">
         <h1>Invoicing without the accounting bloat.</h1>
-        <p>Create clients, add line items, calculate taxes automatically, and track paid or unpaid invoices in seconds.</p>
+        <p>Create clients, add line items, calculate taxes automatically, and track paid or unpaid invoices in seconds.
+        </p>
         <div class="hero-actions">
             <a href="/register" class="btn-primary">Create Free Account</a>
             <a href="/login" class="btn-outline">Sign In to Dashboard</a>
@@ -28,4 +36,5 @@
         <p>&copy; 2026 SmoothBilling</p>
     </footer>
 </body>
+
 </html>

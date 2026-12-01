@@ -31,8 +31,6 @@ def save_json(filepath, data):
 
 @app.route("/")
 def index():
-    if "user_email" in session:
-        return redirect(url_for("dashboard"))
     return render_template("index.html")
 
 
