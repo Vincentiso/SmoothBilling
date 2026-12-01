@@ -30,9 +30,22 @@
                         <input type="text" id="client_name" name="client_name" placeholder="Acme Corp" required>
                     </div>
                     <div>
-                        <label for="tax_rate">Tax Rate (%)</label>
-                        <input type="number" id="tax_rate" name="tax_rate" value="14.975" step="0.001" min="0" max="100"
-                            required>
+                        <label for="tax_rate">Province / Territory (Tax Rate)</label>
+                        <select id="tax_rate" name="tax_rate" required>
+                            <option value="14.975" selected>Quebec — 14.975% (GST + QST)</option>
+                            <option value="13">Ontario — 13% (HST)</option>
+                            <option value="5">Alberta — 5% (GST)</option>
+                            <option value="12">British Columbia — 12% (GST + PST)</option>
+                            <option value="12">Manitoba — 12% (GST + RST)</option>
+                            <option value="15">New Brunswick — 15% (HST)</option>
+                            <option value="15">Newfoundland and Labrador — 15% (HST)</option>
+                            <option value="5">Northwest Territories — 5% (GST)</option>
+                            <option value="14">Nova Scotia — 14% (HST)</option>
+                            <option value="5">Nunavut — 5% (GST)</option>
+                            <option value="15">Prince Edward Island — 15% (HST)</option>
+                            <option value="11">Saskatchewan — 11% (GST + PST)</option>
+                            <option value="5">Yukon — 5% (GST)</option>
+                        </select>
                     </div>
                 </div>
 

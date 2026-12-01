@@ -54,3 +54,42 @@ lineItemsContainer.addEventListener("click", (e) => {
 });
 
 updateTotals();
+
+const taxSelect = document.getElementById("tax_rate");
+
+if (taxSelect) {
+    // Save each option's full label once on page load
+    Array.from(taxSelect.options).forEach((opt) => {
+        opt.dataset.full = opt.textContent;
+    });
+
+    function showShortTax() {
+        Array.from(taxSelect.options).forEach((opt) => {
+            opt.textContent = opt.dataset.full;
+        });
+        const selected = taxSelect.options[taxSelect.selectedIndex];
+        if (selected) {
+            selected.textContent = `${selected.value}%`;
+        }
+    }
+
+    function showFullTax() {
+        Array.from(taxSelect.options).forEach((opt) => {
+            opt.textContent = opt.dataset.full;
+        });
+    }
+
+    // Show just the tax number initially (e.g., "14.975%")
+    showShortTax();
+
+    // Show full province names when opening the dropdown
+    taxSelect.addEventListener("mousedown", showFullTax);
+    taxSelect.addEventListener("focus", showFullTax);
+
+    // Switch back to just the tax number after selecting or clicking away
+    taxSelect.addEventListener("change", () => {
+        showShortTax();
+        taxSelect.blur();
+    });
+    taxSelect.addEventListener("blur", showShortTax);
+}
